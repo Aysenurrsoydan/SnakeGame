@@ -1,0 +1,10 @@
+=== GAME STARTED === Fri Oct 09 12:26:34 EET 2026
+=== INITIAL STATE ===
+Grid: 75x10
+Food: (0,0)
+=====================
+[STARTING] Game loop is starting...
+[TICK] Time: 0.04 s
+ALL SNAKES ARE DEAD! Game over.
+=== GAME OVER ===
+=== GAME ENDED === Fri Oct 09 12:26:34 EET 2026
