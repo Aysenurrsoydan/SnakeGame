@@ -17,7 +17,6 @@
  *   size - number of nodes currently in the list
  */
 public class MyDoublyLinkedList {
-public class MyDoublyLinkedList {
 
     static class Node {
         int[] data;     // Cell coordinates {x, y}
