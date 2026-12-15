@@ -12,15 +12,14 @@ public class Snake {
     Snake(int id, int x, int y, int speed) {
         this.id = id;
         this.speed = speed;
-        this.score = 0;
-        body.addFirst(new int[]{x, y});
+        this.body.addFirst(new int[]{x, y});
     }
 
-    int[] head() { 
+    int[] head() {
         return body.getFirst();
     }
 
-    int[] tail() { 
+    int[] tail() {
         return body.getLast();
     }
 }

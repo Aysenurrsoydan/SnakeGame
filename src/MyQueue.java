@@ -1,9 +1,3 @@
-/**
- * Class: MyQueue
- *
- * A custom FIFO (First In First Out) queue implementation written from scratch.
- * Used by BFS to explore cells in the correct order.
- */
 public class MyQueue {
 
     static class Node {
