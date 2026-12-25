@@ -1,264 +1,625 @@
-=== GAME STARTED === Tue Dec 15 13:21:11 GMT+03:00 2026
+=== GAME STARTED === Fri Dec 25 17:08:57 GMT+03:00 2026
 === INITIAL STATE ===
 Grid: 75x10
-Food: (43,2)
-Snake 0 | head: (8,1) | speed: 1 | character: -
-Snake 1 | head: (38,2) | speed: 3 | character: -
+Food: (4,7)
+Snake 0 | head: (51,8) | speed: 3 | character: -
+Snake 1 | head: (57,2) | speed: 3 | character: *
+Snake 2 | head: (38,7) | speed: 1 | character: -
+Snake 3 | head: (14,0) | speed: 3 | character: *
+Snake 4 | head: (29,3) | speed: 1 | character: #
+Snake 5 | head: (26,4) | speed: 4 | character: -
 =====================
 [STARTING] Game loop is starting...
-[BFS] Snake 0 result: (0,1)
-[BFS] Snake 1 result: (1,0)
-[TICK] Time: 0.008 s
-  Snake 0 | alive=true | head=(8,2) | dir=(0,1) | score=58 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(39,2) | dir=(1,0) | score=95 | length=1 | movesThisTick=true
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 0.149 s
-  Snake 0 | alive=true | head=(9,2) | dir=(1,0) | score=117 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(39,2) | dir=(1,0) | score=95 | length=1 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 0.266 s
-  Snake 0 | alive=true | head=(10,2) | dir=(1,0) | score=177 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(39,2) | dir=(1,0) | score=95 | length=1 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[BFS] Snake 1 result: (1,0)
-[TICK] Time: 0.38 s
-  Snake 0 | alive=true | head=(11,2) | dir=(1,0) | score=238 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(40,2) | dir=(1,0) | score=191 | length=1 | movesThisTick=true
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 0.493 s
-  Snake 0 | alive=true | head=(12,2) | dir=(1,0) | score=301 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(40,2) | dir=(1,0) | score=191 | length=1 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 0.605 s
-  Snake 0 | alive=true | head=(13,2) | dir=(1,0) | score=365 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(40,2) | dir=(1,0) | score=191 | length=1 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[BFS] Snake 1 result: (1,0)
-[TICK] Time: 0.723 s
-  Snake 0 | alive=true | head=(14,2) | dir=(1,0) | score=430 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,2) | dir=(1,0) | score=289 | length=1 | movesThisTick=true
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 0.84 s
-  Snake 0 | alive=true | head=(15,2) | dir=(1,0) | score=496 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,2) | dir=(1,0) | score=289 | length=1 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 0.954 s
-  Snake 0 | alive=true | head=(16,2) | dir=(1,0) | score=563 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,2) | dir=(1,0) | score=289 | length=1 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[BFS] Snake 1 result: (1,0)
-[TICK] Time: 1.068 s
-  Snake 0 | alive=true | head=(17,2) | dir=(1,0) | score=632 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(42,2) | dir=(1,0) | score=388 | length=1 | movesThisTick=true
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 1.183 s
-  Snake 0 | alive=true | head=(18,2) | dir=(1,0) | score=702 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(42,2) | dir=(1,0) | score=388 | length=1 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 1.295 s
-  Snake 0 | alive=true | head=(19,2) | dir=(1,0) | score=773 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(42,2) | dir=(1,0) | score=388 | length=1 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[BFS] Snake 1 result: (1,0)
-[FOOD EATEN] Snake 1 ate the food. Score: 2388
-[TICK] Time: 1.409 s
-  Snake 0 | alive=true | head=(20,2) | dir=(1,0) | score=845 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,2) | dir=(1,0) | score=2388 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.116 s
-  Snake 0 | alive=true | head=(20,3) | dir=(0,1) | score=928 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,2) | dir=(1,0) | score=2388 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.229 s
-  Snake 0 | alive=true | head=(20,4) | dir=(0,1) | score=1012 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,2) | dir=(1,0) | score=2388 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,1)
+[BFS] Snake 0 result: (0,-1)
 [BFS] Snake 1 result: (0,1)
-[TICK] Time: 0.343 s
-  Snake 0 | alive=true | head=(20,5) | dir=(0,1) | score=1098 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,3) | dir=(0,1) | score=2463 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.455 s
-  Snake 0 | alive=true | head=(20,6) | dir=(0,1) | score=1185 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,3) | dir=(0,1) | score=2463 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.569 s
-  Snake 0 | alive=true | head=(20,7) | dir=(0,1) | score=1273 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,3) | dir=(0,1) | score=2463 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,1)
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 3 result: (0,1)
+[BFS] Snake 4 result: (0,1)
+[BFS] Snake 5 result: (0,1)
+[TICK] Time: 0.007 s
+  Snake 0 | alive=true | head=(51,7) | dir=(0,-1) | score=43 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(57,3) | dir=(0,1) | score=31 | length=1 | movesThisTick=true
+  Snake 2 | alive=true | head=(37,7) | dir=(-1,0) | score=60 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,1) | dir=(0,1) | score=81 | length=1 | movesThisTick=true
+  Snake 4 | alive=true | head=(29,4) | dir=(0,1) | score=66 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,5) | dir=(0,1) | score=71 | length=1 | movesThisTick=true
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 4 result: (0,1)
+[TICK] Time: 0.163 s
+  Snake 0 | alive=true | head=(51,7) | dir=(0,-1) | score=43 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,3) | dir=(0,1) | score=31 | length=1 | movesThisTick=false
+  Snake 2 | alive=true | head=(36,7) | dir=(-1,0) | score=121 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,1) | dir=(0,1) | score=81 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(29,5) | dir=(0,1) | score=133 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,5) | dir=(0,1) | score=71 | length=1 | movesThisTick=false
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 4 result: (0,1)
+[TICK] Time: 0.293 s
+  Snake 0 | alive=true | head=(51,7) | dir=(0,-1) | score=43 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,3) | dir=(0,1) | score=31 | length=1 | movesThisTick=false
+  Snake 2 | alive=true | head=(35,7) | dir=(-1,0) | score=184 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,1) | dir=(0,1) | score=81 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(29,6) | dir=(0,1) | score=202 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,5) | dir=(0,1) | score=71 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
 [BFS] Snake 1 result: (0,1)
-[TICK] Time: 0.683 s
-  Snake 0 | alive=true | head=(20,8) | dir=(0,1) | score=1362 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,4) | dir=(0,1) | score=2539 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.797 s
-  Snake 0 | alive=true | head=(20,9) | dir=(0,1) | score=1452 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,4) | dir=(0,1) | score=2539 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 0.909 s
-  Snake 0 | alive=true | head=(21,9) | dir=(1,0) | score=1544 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,4) | dir=(0,1) | score=2539 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 3 result: (0,1)
+[BFS] Snake 4 result: (0,1)
+[TICK] Time: 0.422 s
+  Snake 0 | alive=true | head=(50,7) | dir=(-1,0) | score=88 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(57,4) | dir=(0,1) | score=64 | length=1 | movesThisTick=true
+  Snake 2 | alive=true | head=(34,7) | dir=(-1,0) | score=248 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,2) | dir=(0,1) | score=163 | length=1 | movesThisTick=true
+  Snake 4 | alive=true | head=(29,7) | dir=(0,1) | score=272 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,5) | dir=(0,1) | score=71 | length=1 | movesThisTick=false
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 4 result: (-1,0)
+[BFS] Snake 5 result: (0,1)
+[TICK] Time: 0.551 s
+  Snake 0 | alive=true | head=(50,7) | dir=(-1,0) | score=88 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,4) | dir=(0,1) | score=64 | length=1 | movesThisTick=false
+  Snake 2 | alive=true | head=(33,7) | dir=(-1,0) | score=313 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,2) | dir=(0,1) | score=163 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(28,7) | dir=(-1,0) | score=343 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,6) | dir=(0,1) | score=143 | length=1 | movesThisTick=true
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 0.678 s
+  Snake 0 | alive=true | head=(50,7) | dir=(-1,0) | score=88 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,4) | dir=(0,1) | score=64 | length=1 | movesThisTick=false
+  Snake 2 | alive=true | head=(32,7) | dir=(-1,0) | score=379 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,2) | dir=(0,1) | score=163 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(27,7) | dir=(-1,0) | score=415 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,6) | dir=(0,1) | score=143 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
 [BFS] Snake 1 result: (0,1)
-[TICK] Time: 1.039 s
-  Snake 0 | alive=true | head=(22,9) | dir=(1,0) | score=1637 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,5) | dir=(0,1) | score=2616 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 1.168 s
-  Snake 0 | alive=true | head=(23,9) | dir=(1,0) | score=1731 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,5) | dir=(0,1) | score=2616 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 1.306 s
-  Snake 0 | alive=true | head=(24,9) | dir=(1,0) | score=1826 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,5) | dir=(0,1) | score=2616 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 3 result: (0,1)
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 0.807 s
+  Snake 0 | alive=true | head=(49,7) | dir=(-1,0) | score=134 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(57,5) | dir=(0,1) | score=98 | length=1 | movesThisTick=true
+  Snake 2 | alive=true | head=(31,7) | dir=(-1,0) | score=446 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,3) | dir=(0,1) | score=246 | length=1 | movesThisTick=true
+  Snake 4 | alive=true | head=(26,7) | dir=(-1,0) | score=488 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,6) | dir=(0,1) | score=143 | length=1 | movesThisTick=false
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 0.936 s
+  Snake 0 | alive=true | head=(49,7) | dir=(-1,0) | score=134 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,5) | dir=(0,1) | score=98 | length=1 | movesThisTick=false
+  Snake 2 | alive=true | head=(30,7) | dir=(-1,0) | score=515 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,3) | dir=(0,1) | score=246 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(25,7) | dir=(-1,0) | score=563 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,6) | dir=(0,1) | score=143 | length=1 | movesThisTick=false
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 4 result: (-1,0)
+[BFS] Snake 5 result: (0,1)
+[TICK] Time: 1.083 s
+  Snake 0 | alive=true | head=(49,7) | dir=(-1,0) | score=134 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,5) | dir=(0,1) | score=98 | length=1 | movesThisTick=false
+  Snake 2 | alive=true | head=(29,7) | dir=(-1,0) | score=585 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,3) | dir=(0,1) | score=246 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(24,7) | dir=(-1,0) | score=639 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=true
+[BFS] Snake 0 result: (-1,0)
 [BFS] Snake 1 result: (0,1)
-[TICK] Time: 1.437 s
-  Snake 0 | alive=true | head=(25,9) | dir=(1,0) | score=1922 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,6) | dir=(0,1) | score=2694 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 1.56 s
-  Snake 0 | alive=true | head=(26,9) | dir=(1,0) | score=2020 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,6) | dir=(0,1) | score=2694 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
-[TICK] Time: 1.675 s
-  Snake 0 | alive=true | head=(27,9) | dir=(1,0) | score=2119 | length=1 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,6) | dir=(0,1) | score=2694 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (1,0)
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 3 result: (0,1)
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 1.219 s
+  Snake 0 | alive=true | head=(48,7) | dir=(-1,0) | score=181 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(57,6) | dir=(0,1) | score=133 | length=1 | movesThisTick=true
+  Snake 2 | alive=true | head=(28,7) | dir=(-1,0) | score=656 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,4) | dir=(0,1) | score=330 | length=1 | movesThisTick=true
+  Snake 4 | alive=true | head=(23,7) | dir=(-1,0) | score=716 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 1.361 s
+  Snake 0 | alive=true | head=(48,7) | dir=(-1,0) | score=181 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,6) | dir=(0,1) | score=133 | length=1 | movesThisTick=false
+  Snake 2 | alive=true | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,4) | dir=(0,1) | score=330 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(22,7) | dir=(-1,0) | score=794 | length=1 | movesThisTick=true
+  Snake 5 | alive=true | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 2 result: (-1,0)
+[BFS] Snake 4 result: (-1,0)
+[COLLISION] Snake 2 collided with Snake 5 at (26,7). Both die.
+[TICK] Time: 1.488 s
+  Snake 0 | alive=true | head=(48,7) | dir=(-1,0) | score=181 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,6) | dir=(0,1) | score=133 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=true
+  Snake 3 | alive=true | head=(14,4) | dir=(0,1) | score=330 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(21,7) | dir=(-1,0) | score=874 | length=1 | movesThisTick=true
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
 [BFS] Snake 1 result: (0,1)
-[FOOD EATEN] Snake 0 ate the food. Score: 4119
-[TICK] Time: 1.793 s
-  Snake 0 | alive=true | head=(28,9) | dir=(1,0) | score=4119 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,7) | dir=(0,1) | score=2774 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (0,-1)
-[TICK] Time: 0.115 s
-  Snake 0 | alive=true | head=(28,8) | dir=(0,-1) | score=4194 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,7) | dir=(0,1) | score=2774 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,-1)
-[TICK] Time: 0.231 s
-  Snake 0 | alive=true | head=(28,7) | dir=(0,-1) | score=4270 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,7) | dir=(0,1) | score=2774 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,-1)
-[BFS] Snake 1 result: (0,-1)
-[TICK] Time: 0.345 s
-  Snake 0 | alive=true | head=(28,6) | dir=(0,-1) | score=4347 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,6) | dir=(0,-1) | score=2774 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (0,-1)
-[TICK] Time: 0.461 s
-  Snake 0 | alive=true | head=(28,5) | dir=(0,-1) | score=4425 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,6) | dir=(0,-1) | score=2774 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,-1)
-[TICK] Time: 0.575 s
-  Snake 0 | alive=true | head=(28,4) | dir=(0,-1) | score=4505 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,6) | dir=(0,-1) | score=2774 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,-1)
-[BFS] Snake 1 result: (0,-1)
-[TICK] Time: 0.692 s
-  Snake 0 | alive=true | head=(28,3) | dir=(0,-1) | score=4586 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,5) | dir=(0,-1) | score=2834 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (0,-1)
-[TICK] Time: 0.812 s
-  Snake 0 | alive=true | head=(28,2) | dir=(0,-1) | score=4668 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,5) | dir=(0,-1) | score=2834 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (-1,0)
-[TICK] Time: 0.927 s
-  Snake 0 | alive=true | head=(27,2) | dir=(-1,0) | score=4751 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,5) | dir=(0,-1) | score=2834 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (-1,0)
-[BFS] Snake 1 result: (0,-1)
-[TICK] Time: 1.052 s
-  Snake 0 | alive=true | head=(26,2) | dir=(-1,0) | score=4835 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,4) | dir=(0,-1) | score=2895 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (-1,0)
-[TICK] Time: 1.167 s
-  Snake 0 | alive=true | head=(25,2) | dir=(-1,0) | score=4921 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,4) | dir=(0,-1) | score=2895 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (-1,0)
-[TICK] Time: 1.294 s
-  Snake 0 | alive=true | head=(24,2) | dir=(-1,0) | score=5008 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,4) | dir=(0,-1) | score=2895 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (-1,0)
-[BFS] Snake 1 result: (0,-1)
-[TICK] Time: 1.407 s
-  Snake 0 | alive=true | head=(23,2) | dir=(-1,0) | score=5096 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,3) | dir=(0,-1) | score=2958 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (-1,0)
-[TICK] Time: 1.521 s
-  Snake 0 | alive=true | head=(22,2) | dir=(-1,0) | score=5185 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,3) | dir=(0,-1) | score=2958 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (-1,0)
-[TICK] Time: 1.637 s
-  Snake 0 | alive=true | head=(21,2) | dir=(-1,0) | score=5275 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,3) | dir=(0,-1) | score=2958 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (-1,0)
-[BFS] Snake 1 result: (0,-1)
-[TICK] Time: 1.752 s
-  Snake 0 | alive=true | head=(20,2) | dir=(-1,0) | score=5367 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,2) | dir=(0,-1) | score=3022 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (-1,0)
-[TICK] Time: 1.871 s
-  Snake 0 | alive=true | head=(19,2) | dir=(-1,0) | score=5460 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,2) | dir=(0,-1) | score=3022 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (-1,0)
-[TICK] Time: 1.986 s
-  Snake 0 | alive=true | head=(18,2) | dir=(-1,0) | score=5554 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(43,2) | dir=(0,-1) | score=3022 | length=2 | movesThisTick=false
+[BFS] Snake 3 result: (0,1)
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 1.621 s
+  Snake 0 | alive=true | head=(47,7) | dir=(-1,0) | score=229 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(57,7) | dir=(0,1) | score=169 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=true | head=(14,5) | dir=(0,1) | score=416 | length=1 | movesThisTick=true
+  Snake 4 | alive=true | head=(20,7) | dir=(-1,0) | score=955 | length=1 | movesThisTick=true
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 1.748 s
+  Snake 0 | alive=true | head=(47,7) | dir=(-1,0) | score=229 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,7) | dir=(0,1) | score=169 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=true | head=(14,5) | dir=(0,1) | score=416 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(19,7) | dir=(-1,0) | score=1037 | length=1 | movesThisTick=true
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 1.876 s
+  Snake 0 | alive=true | head=(47,7) | dir=(-1,0) | score=229 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(57,7) | dir=(0,1) | score=169 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=true | head=(14,5) | dir=(0,1) | score=416 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(18,7) | dir=(-1,0) | score=1120 | length=1 | movesThisTick=true
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
 [BFS] Snake 0 result: (-1,0)
 [BFS] Snake 1 result: (-1,0)
-[TICK] Time: 2.102 s
-  Snake 0 | alive=true | head=(17,2) | dir=(-1,0) | score=5649 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(42,2) | dir=(-1,0) | score=3087 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (-1,0)
-[TICK] Time: 2.22 s
-  Snake 0 | alive=true | head=(16,2) | dir=(-1,0) | score=5745 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(42,2) | dir=(-1,0) | score=3087 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (-1,0)
-[TICK] Time: 2.335 s
-  Snake 0 | alive=true | head=(15,2) | dir=(-1,0) | score=5843 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(42,2) | dir=(-1,0) | score=3087 | length=2 | movesThisTick=false
+[BFS] Snake 3 result: (0,1)
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 2.002 s
+  Snake 0 | alive=true | head=(46,7) | dir=(-1,0) | score=278 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(56,7) | dir=(-1,0) | score=206 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=true | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=true
+  Snake 4 | alive=true | head=(17,7) | dir=(-1,0) | score=1204 | length=1 | movesThisTick=true
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 2.129 s
+  Snake 0 | alive=true | head=(46,7) | dir=(-1,0) | score=278 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(56,7) | dir=(-1,0) | score=206 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=true | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(16,7) | dir=(-1,0) | score=1290 | length=1 | movesThisTick=true
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 4 result: (-1,0)
+[TICK] Time: 2.256 s
+  Snake 0 | alive=true | head=(46,7) | dir=(-1,0) | score=278 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(56,7) | dir=(-1,0) | score=206 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=true | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=true | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=true
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
 [BFS] Snake 0 result: (-1,0)
 [BFS] Snake 1 result: (-1,0)
-[TICK] Time: 2.452 s
-  Snake 0 | alive=true | head=(14,2) | dir=(-1,0) | score=5942 | length=2 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,2) | dir=(-1,0) | score=3153 | length=2 | movesThisTick=true
+[BFS] Snake 3 result: (0,1)
+[BFS] Snake 4 result: (-1,0)
+[COLLISION] Snake 3 and Snake 4 targeted the same cell (14,7). Both die.
+[TICK] Time: 2.381 s
+  Snake 0 | alive=true | head=(45,7) | dir=(-1,0) | score=329 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(55,7) | dir=(-1,0) | score=245 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=true
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=true
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 2.518 s
+  Snake 0 | alive=true | head=(45,7) | dir=(-1,0) | score=329 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(55,7) | dir=(-1,0) | score=245 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 2.655 s
+  Snake 0 | alive=true | head=(45,7) | dir=(-1,0) | score=329 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(55,7) | dir=(-1,0) | score=245 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
 [BFS] Snake 0 result: (-1,0)
-[FOOD EATEN] Snake 0 ate the food. Score: 7942
-[TICK] Time: 2.566 s
-  Snake 0 | alive=true | head=(13,2) | dir=(-1,0) | score=7942 | length=3 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,2) | dir=(-1,0) | score=3153 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.12 s
-  Snake 0 | alive=true | head=(13,3) | dir=(0,1) | score=8019 | length=3 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,2) | dir=(-1,0) | score=3153 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,1)
-[BFS] Snake 1 result: (0,1)
-[TICK] Time: 0.237 s
-  Snake 0 | alive=true | head=(13,4) | dir=(0,1) | score=8097 | length=3 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,3) | dir=(0,1) | score=3196 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.354 s
-  Snake 0 | alive=true | head=(13,5) | dir=(0,1) | score=8177 | length=3 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,3) | dir=(0,1) | score=3196 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.471 s
-  Snake 0 | alive=true | head=(13,6) | dir=(0,1) | score=8258 | length=3 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,3) | dir=(0,1) | score=3196 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,1)
-[BFS] Snake 1 result: (0,1)
-[TICK] Time: 0.589 s
-  Snake 0 | alive=true | head=(13,7) | dir=(0,1) | score=8340 | length=3 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,4) | dir=(0,1) | score=3241 | length=2 | movesThisTick=true
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.707 s
-  Snake 0 | alive=true | head=(13,8) | dir=(0,1) | score=8423 | length=3 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,4) | dir=(0,1) | score=3241 | length=2 | movesThisTick=false
-[BFS] Snake 0 result: (0,1)
-[TICK] Time: 0.833 s
-  Snake 0 | alive=true | head=(13,9) | dir=(0,1) | score=8507 | length=3 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,4) | dir=(0,1) | score=3241 | length=2 | movesThisTick=false
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 2.794 s
+  Snake 0 | alive=true | head=(44,7) | dir=(-1,0) | score=381 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(54,7) | dir=(-1,0) | score=285 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 2.938 s
+  Snake 0 | alive=true | head=(44,7) | dir=(-1,0) | score=381 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(54,7) | dir=(-1,0) | score=285 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 3.068 s
+  Snake 0 | alive=true | head=(44,7) | dir=(-1,0) | score=381 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(54,7) | dir=(-1,0) | score=285 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
 [BFS] Snake 0 result: (-1,0)
-[BFS] Snake 1 result: (0,1)
-[TICK] Time: 0.959 s
-  Snake 0 | alive=true | head=(12,9) | dir=(-1,0) | score=8593 | length=3 | movesThisTick=true
-  Snake 1 | alive=true | head=(41,5) | dir=(0,1) | score=3287 | length=2 | movesThisTick=true
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 3.209 s
+  Snake 0 | alive=true | head=(43,7) | dir=(-1,0) | score=434 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(53,7) | dir=(-1,0) | score=326 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 3.353 s
+  Snake 0 | alive=true | head=(43,7) | dir=(-1,0) | score=434 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(53,7) | dir=(-1,0) | score=326 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 3.493 s
+  Snake 0 | alive=true | head=(43,7) | dir=(-1,0) | score=434 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(53,7) | dir=(-1,0) | score=326 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
 [BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 3.624 s
+  Snake 0 | alive=true | head=(42,7) | dir=(-1,0) | score=488 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(52,7) | dir=(-1,0) | score=368 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 3.768 s
+  Snake 0 | alive=true | head=(42,7) | dir=(-1,0) | score=488 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(52,7) | dir=(-1,0) | score=368 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 3.912 s
+  Snake 0 | alive=true | head=(42,7) | dir=(-1,0) | score=488 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(52,7) | dir=(-1,0) | score=368 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 4.056 s
+  Snake 0 | alive=true | head=(41,7) | dir=(-1,0) | score=543 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(51,7) | dir=(-1,0) | score=411 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 4.2 s
+  Snake 0 | alive=true | head=(41,7) | dir=(-1,0) | score=543 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(51,7) | dir=(-1,0) | score=411 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 4.334 s
+  Snake 0 | alive=true | head=(41,7) | dir=(-1,0) | score=543 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(51,7) | dir=(-1,0) | score=411 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 4.462 s
+  Snake 0 | alive=true | head=(40,7) | dir=(-1,0) | score=600 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(50,7) | dir=(-1,0) | score=456 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 4.609 s
+  Snake 0 | alive=true | head=(40,7) | dir=(-1,0) | score=600 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(50,7) | dir=(-1,0) | score=456 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 4.747 s
+  Snake 0 | alive=true | head=(40,7) | dir=(-1,0) | score=600 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(50,7) | dir=(-1,0) | score=456 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 4.889 s
+  Snake 0 | alive=true | head=(39,7) | dir=(-1,0) | score=658 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(49,7) | dir=(-1,0) | score=502 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 5.028 s
+  Snake 0 | alive=true | head=(39,7) | dir=(-1,0) | score=658 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(49,7) | dir=(-1,0) | score=502 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 5.177 s
+  Snake 0 | alive=true | head=(39,7) | dir=(-1,0) | score=658 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(49,7) | dir=(-1,0) | score=502 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 5.316 s
+  Snake 0 | alive=true | head=(38,7) | dir=(-1,0) | score=658 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(48,7) | dir=(-1,0) | score=549 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 5.462 s
+  Snake 0 | alive=true | head=(38,7) | dir=(-1,0) | score=658 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(48,7) | dir=(-1,0) | score=549 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 5.599 s
+  Snake 0 | alive=true | head=(38,7) | dir=(-1,0) | score=658 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(48,7) | dir=(-1,0) | score=549 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 5.74 s
+  Snake 0 | alive=true | head=(37,7) | dir=(-1,0) | score=718 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(47,7) | dir=(-1,0) | score=597 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 5.884 s
+  Snake 0 | alive=true | head=(37,7) | dir=(-1,0) | score=718 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(47,7) | dir=(-1,0) | score=597 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 6.028 s
+  Snake 0 | alive=true | head=(37,7) | dir=(-1,0) | score=718 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(47,7) | dir=(-1,0) | score=597 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 6.155 s
+  Snake 0 | alive=true | head=(36,7) | dir=(-1,0) | score=779 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(46,7) | dir=(-1,0) | score=646 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 6.294 s
+  Snake 0 | alive=true | head=(36,7) | dir=(-1,0) | score=779 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(46,7) | dir=(-1,0) | score=646 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 6.433 s
+  Snake 0 | alive=true | head=(36,7) | dir=(-1,0) | score=779 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(46,7) | dir=(-1,0) | score=646 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 6.574 s
+  Snake 0 | alive=true | head=(35,7) | dir=(-1,0) | score=842 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(45,7) | dir=(-1,0) | score=697 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 6.706 s
+  Snake 0 | alive=true | head=(35,7) | dir=(-1,0) | score=842 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(45,7) | dir=(-1,0) | score=697 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 6.846 s
+  Snake 0 | alive=true | head=(35,7) | dir=(-1,0) | score=842 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(45,7) | dir=(-1,0) | score=697 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 6.993 s
+  Snake 0 | alive=true | head=(34,7) | dir=(-1,0) | score=906 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(44,7) | dir=(-1,0) | score=749 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 7.132 s
+  Snake 0 | alive=true | head=(34,7) | dir=(-1,0) | score=906 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(44,7) | dir=(-1,0) | score=749 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 7.269 s
+  Snake 0 | alive=true | head=(34,7) | dir=(-1,0) | score=906 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(44,7) | dir=(-1,0) | score=749 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 7.415 s
+  Snake 0 | alive=true | head=(33,7) | dir=(-1,0) | score=971 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(43,7) | dir=(-1,0) | score=802 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 7.56 s
+  Snake 0 | alive=true | head=(33,7) | dir=(-1,0) | score=971 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(43,7) | dir=(-1,0) | score=802 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 7.703 s
+  Snake 0 | alive=true | head=(33,7) | dir=(-1,0) | score=971 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(43,7) | dir=(-1,0) | score=802 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 7.844 s
+  Snake 0 | alive=true | head=(32,7) | dir=(-1,0) | score=1037 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(42,7) | dir=(-1,0) | score=856 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 7.989 s
+  Snake 0 | alive=true | head=(32,7) | dir=(-1,0) | score=1037 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(42,7) | dir=(-1,0) | score=856 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 8.134 s
+  Snake 0 | alive=true | head=(32,7) | dir=(-1,0) | score=1037 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(42,7) | dir=(-1,0) | score=856 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 8.28 s
+  Snake 0 | alive=true | head=(31,7) | dir=(-1,0) | score=1104 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(41,7) | dir=(-1,0) | score=911 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 8.424 s
+  Snake 0 | alive=true | head=(31,7) | dir=(-1,0) | score=1104 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(41,7) | dir=(-1,0) | score=911 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 8.569 s
+  Snake 0 | alive=true | head=(31,7) | dir=(-1,0) | score=1104 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(41,7) | dir=(-1,0) | score=911 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 8.707 s
+  Snake 0 | alive=true | head=(30,7) | dir=(-1,0) | score=1173 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(40,7) | dir=(-1,0) | score=968 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 8.844 s
+  Snake 0 | alive=true | head=(30,7) | dir=(-1,0) | score=1173 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(40,7) | dir=(-1,0) | score=968 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 8.981 s
+  Snake 0 | alive=true | head=(30,7) | dir=(-1,0) | score=1173 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(40,7) | dir=(-1,0) | score=968 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 9.123 s
+  Snake 0 | alive=true | head=(29,7) | dir=(-1,0) | score=1243 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(39,7) | dir=(-1,0) | score=1026 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 9.271 s
+  Snake 0 | alive=true | head=(29,7) | dir=(-1,0) | score=1243 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(39,7) | dir=(-1,0) | score=1026 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 9.41 s
+  Snake 0 | alive=true | head=(29,7) | dir=(-1,0) | score=1243 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(39,7) | dir=(-1,0) | score=1026 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 9.553 s
+  Snake 0 | alive=true | head=(28,7) | dir=(-1,0) | score=1314 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(38,7) | dir=(-1,0) | score=1026 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 9.695 s
+  Snake 0 | alive=true | head=(28,7) | dir=(-1,0) | score=1314 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(38,7) | dir=(-1,0) | score=1026 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[TICK] Time: 9.836 s
+  Snake 0 | alive=true | head=(28,7) | dir=(-1,0) | score=1314 | length=1 | movesThisTick=false
+  Snake 1 | alive=true | head=(38,7) | dir=(-1,0) | score=1026 | length=1 | movesThisTick=false
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+[BFS] Snake 0 result: (-1,0)
+[BFS] Snake 1 result: (-1,0)
+[TICK] Time: 9.979 s
+  Snake 0 | alive=true | head=(27,7) | dir=(-1,0) | score=1386 | length=1 | movesThisTick=true
+  Snake 1 | alive=true | head=(37,7) | dir=(-1,0) | score=1086 | length=1 | movesThisTick=true
+  Snake 2 | alive=false | head=(27,7) | dir=(-1,0) | score=728 | length=1 | movesThisTick=false
+  Snake 3 | alive=false | head=(14,6) | dir=(0,1) | score=503 | length=1 | movesThisTick=false
+  Snake 4 | alive=false | head=(15,7) | dir=(-1,0) | score=1377 | length=1 | movesThisTick=false
+  Snake 5 | alive=false | head=(26,7) | dir=(0,1) | score=216 | length=1 | movesThisTick=false
+TIMEOUT! Food was not eaten within 10 seconds. Game over.
+=== GAME OVER ===
+Snake 0 | speed=3 | score=1386 | alive
+Snake 1 | speed=3 | score=1086 | alive
+Snake 2 | speed=1 | score=728 | DEAD
+Snake 3 | speed=3 | score=503 | DEAD
+Snake 4 | speed=1 | score=1377 | DEAD
+Snake 5 | speed=4 | score=216 | DEAD
+=== GAME ENDED === Fri Dec 25 17:09:07 GMT+03:00 2026

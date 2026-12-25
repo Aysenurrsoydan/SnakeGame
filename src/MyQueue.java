@@ -40,7 +40,7 @@ public class MyQueue {
         if (front == null) {
             rear = null;
         }
-        size--;
+        size--; 
         return removedData;
     }
 
